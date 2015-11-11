@@ -1,5 +1,5 @@
-Welcome to the raspCC1101 wiki!
-#Gpio setup: 
+#Welcome to the raspCC1101 wiki!
+##Gpio setup: 
 
 --Pi--  cc1101  
 ----------------
