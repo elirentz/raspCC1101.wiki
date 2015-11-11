@@ -1,5 +1,6 @@
 Welcome to the raspCC1101 wiki!
 #Gpio setup: 
+
 --Pi--  cc1101 
 ----------------
 * Gpio4 <- GDO2 
